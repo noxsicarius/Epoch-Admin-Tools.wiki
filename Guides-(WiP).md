@@ -1,5 +1,3 @@
-### Guides (WiP):
-
 * Add Admins and configure access
 * Add a new Admin rank
 * Add vehicles to the Vehicle Menu
