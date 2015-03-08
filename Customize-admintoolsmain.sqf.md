@@ -21,5 +21,4 @@ To add an option to a sub menu:
 
 To remove an option simply add // in front of the line or delete it
 
-####Notice:
-Do not modify the last line of the document
+####Do not modify the last line of the document
